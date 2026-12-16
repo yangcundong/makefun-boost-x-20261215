@@ -1,4 +1,12 @@
-# A make.fun boost-posts starter
+# Boost X entry
+
+[![make.fun · boost-x-daily-20261215-2000](https://make.fun/badge/boost-x-daily-20261215-2000.svg)](https://make.fun/bounty/boost-x-daily-20261215-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261215-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261215-2000/yangcundong/makefun-boost-x-20261215/rank.svg)](https://make.fun/bounty/boost-x-daily-20261215-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261215-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261215-2000/yangcundong/makefun-boost-x-20261215/reward.svg)](https://make.fun/bounty/boost-x-daily-20261215-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261215-2000)
+
+Four quote posts boosting @makefunai, listed in POSTS.json. Bounty: https://make.fun/bounty/boost-x-daily-20261215-2000
+
+## Starter notes
 
 A working entry for one of make.fun's bounties for boosting make.fun's newest posts on X: you make up to 4 posts of
 your own on X, each one a quote of, or a direct reply to, a different one of make.fun's newest posts on
